@@ -1,0 +1,44 @@
+# Security Configuration
+
+# Keystore files - NEVER commit these
+
+_.jks
+_.keystore
+android/key.properties
+android/app/key.properties
+
+# Service account files
+
+**/google-services.json
+**/GoogleService-Info.plist
+service-account\*.json
+
+# Environment files
+
+.env
+.env.\*
+!.env.example
+
+# API keys and secrets
+
+**/secrets.dart
+**/api_keys.dart
+
+# iOS signing
+
+ios/_.mobileprovision
+ios/_.p12
+ios/\*.cer
+ios/ExportOptions.plist
+
+# Build outputs (already in .gitignore but ensure these are there)
+
+build/
+_.aab
+_.apk
+\*.ipa
+
+# Firebase
+
+firebase.json
+.firebaserc
